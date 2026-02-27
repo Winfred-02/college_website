@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    colleges.html
+
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Colleges List</h2>
+<ul>
+    {% for college in colleges %}
+        <li>{{ college }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
+</body>
+</html>
